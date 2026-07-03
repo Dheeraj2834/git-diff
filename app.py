@@ -1,7 +1,7 @@
 student = {
     "name": "Dheeraj",
     "age": 26,
-    "course": "Git"
+    "course": "DevOps"
 }
 
 print(student["name"])
