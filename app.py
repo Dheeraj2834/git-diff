@@ -1,5 +1,5 @@
 student = {
-    "name": "Dheeraj",
+    "name": "Bandaru Dheeraj",
     "age": 26,
     "course": "AWS and DevOps"
 }
